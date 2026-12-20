@@ -16,14 +16,20 @@ To ensure an unbiased evaluation, four binary classification models were evaluat
 Model	Test Accuracy	ROC-AUC Score	True Positives (TP)	False Negatives (FN)	False Positives (FP)	Verdict
 
 Logistic Regression
+
 	87.90% (218/248)	0.925	25	22	8	Best Overall Model
-Random Forest
-	87.90% (218/248)	0.914	22	25	5	Strong runner-up; fewest false alarms
 	
+Random Forest
+
+	87.90% (218/248)	0.914	22	25	5	Strong runner-up; fewest false alarms
+
+
 XGBoost
+
 	87.50% (217/248)	0.911	24	23	8	Solid gradient-boosted performance
 	
 Decision Tree
+
 	83.87% (208/248)	0.785	25	22	18	Weakest; higher false-positive errors
 
 
